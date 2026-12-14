@@ -1,0 +1,20 @@
+{
+  "tenants": [
+    {"id": "acme", "name": "Acme Corp"},
+    {"id": "globex", "name": "Globex Inc"}
+  ],
+  "users": [
+    {"id": "alice", "tenant_id": "acme", "email": "alice@acme.example", "display_name": "Alice (HR)", "roles": ["employee", "hr"]},
+    {"id": "bob", "tenant_id": "acme", "email": "bob@acme.example", "display_name": "Bob", "roles": ["employee"]},
+    {"id": "carol", "tenant_id": "acme", "email": "carol@acme.example", "display_name": "Carol (read-only)", "roles": ["viewer"]},
+    {"id": "dave", "tenant_id": "acme", "email": "dave@acme.example", "display_name": "Dave (admin)", "roles": ["admin"]},
+    {"id": "gina", "tenant_id": "globex", "email": "gina@globex.example", "display_name": "Gina", "roles": ["employee"]}
+  ],
+  "tokens": {
+    "dev-alice": "alice",
+    "dev-bob": "bob",
+    "dev-carol": "carol",
+    "dev-dave": "dave",
+    "dev-gina": "gina"
+  }
+}

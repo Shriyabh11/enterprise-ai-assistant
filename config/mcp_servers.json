@@ -1,0 +1,23 @@
+{
+  "servers": {
+    "documents": {
+      "transport": "stdio",
+      "command": "${PYTHON}",
+      "args": ["-m", "servers.documents.server"],
+      "cwd": "${PROJECT_ROOT}",
+      "env": {
+        "EA_SIGNING_SECRET": "${EA_SIGNING_SECRET}",
+        "EA_SAMPLE_DOCUMENTS_DIR": "${EA_SAMPLE_DOCUMENTS_DIR}"
+      }
+    },
+    "operations": {
+      "transport": "stdio",
+      "command": "${PYTHON}",
+      "args": ["-m", "servers.operations.server"],
+      "cwd": "${PROJECT_ROOT}",
+      "env": {
+        "EA_SIGNING_SECRET": "${EA_SIGNING_SECRET}"
+      }
+    }
+  }
+}
